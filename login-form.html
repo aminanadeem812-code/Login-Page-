@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login-form</title>
+    <link rel="stylesheet" type="text/CSS" href="style4.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+        <div class="in">
+            <div class="left">
+                <img src="images/girlflower.jpg" alt="a girl with flowers" width="300" height="300">
+
+            </div>
+            <div class="right">
+
+            
+            <h1> Welcome To Login Page</h1>
+                    Username:
+                    <input type="text" id="username">
+                    <i class="fa-solid fa-circle-user"></i><br><br>
+                    
+
+                    Email type:   
+                       <input type="email"  id="email">
+                       <i class="fa-solid fa-envelope"></i><br><br>
+                    Password:
+                    <input type="password" id="password">
+                    <i class="fa-solid fa-lock"></i>
+                    
+                        <button type="submit" onclick="login()">Sign In</button>
+                        
+                        <p> forgot password?</p>
+                    </div>
+        </div>
+        <script>
+            function login(){
+
+            
+            let user=document.getElementById("username").value;
+        let pass=document.getElementById("password").value;
+    let ema=document.getElementById("email").value;
+if(user=="" || pass=="" || email==""){
+alert("please fill all the feilds ");
+}
+
+else{
+    window.location.href="welcome.html";
+
+}
+            }
+        </script>
+        
+    
+</body>
+</html>
